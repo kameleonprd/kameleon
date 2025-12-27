@@ -1,0 +1,9 @@
+[submodule "kameleon-backend"]
+	path = kameleon-backend
+	url = https://github.com/kameleonprd/kameleon-backend.git
+[submodule "kameleon-dashboard"]
+	path = kameleon-dashboard
+	url = https://github.com/kameleonprd/kameleon-dashboard.git
+[submodule "kameleon-home"]
+	path = kameleon-home
+	url = https://github.com/kameleonprd/kameleon-home.git
